@@ -1,0 +1,245 @@
+
+
+If you have downloaded an older version of Toolkit:
+1. [Check here](02.-Downloading-SRA-Toolkit.md#download-the-sra-toolkit) to see if there is a newer version
+2. Before installing a newer version, delete or remove the outdated version
+3. [Update your PATH variable](02.-Downloading-SRA-Toolkit.md#download-the-sra-toolkit) to the new version
+
+Toolkit installs with default settings. Review and adjust these settings using the _vdb-config_ tool. 
+
+## Adjust Toolkit Settings Using the _vdb-config_ Tool 
+
+**vdb-config Tool**
+
+The _vdb-config_ tool has a user interface used for adjusting Toolkit settings. See Figure below. 
+
+Alternatively, you can use a terminal window and type [vdb-config](toolkit-tools-options.md#vdb-config) commands to adjust settings.  
+
+**Figure. vdb-config Interface – Main Tab**
+
+![vdb-config Interface - Main Tab](images/02/vdb-config-main.png)
+
+### **To adjust Toolkit settings:** 
+
+1. From the command line, type the following command to open the vdb-config tool interface: 
+
+`vdb-config -i`
+
+![vdb-config -i Command](images/02/vdb-config-i.png)
+
+2. Press the **Enter** key and wait for interface to load. It may take a few moments to load. 
+
+The blue _vdb-config_ interface displays. 
+
+To move the cursor on the _vdb-config_ screen: 
+
+* PC: Press the **Tab** key on a PC  
+
+* Mac: Press **Option and Tab keys** at the same time to jump to the next option  
+
+* Press the **letter key** that corresponds to the option with the letter highlighted in red
+
+## Main Tab 
+
+From the interactive _vdb-config_ screen, the _Main_ tab on the vdb-config page displays. 
+
+![vdb-config -i Command](images/02/vdb-config-main-arrow.png)
+
+### **Enable Remote Access Option** 
+
+The _Enable Remote Access_ option enables the SRA Toolkit tools to connect to SRA remote storage locations (NCBI, AWS, or GCP) via https. 
+
+3. Press the **E key** until the **X** displays in the box to _Enable Remote Access_. 
+
+![vdb-config -i Command](images/02/vdb-config-main-enableremoteaccess.png)
+
+### **Prefer SRA Lite files (simplified base quality scores)**
+
+4. To select the option, _Prefer SRA Lite files with simplified base quality scores_, which will select SRA Lite files with simplified base quality scores when downloading, press the **Q key** until an _X_ displays in the box next to .  
+
+  * To opt for downloads with the _SRA format with full per base quality scores_ (download is slower and uses more storage), leave the option not selected or press the **Q key** until the _X_ no longer displays.
+ 
+![vdb-config -i Command](images/02/vdb-config-main-qualityscores.png)
+
+    
+
+For more information about SRA and SRA Lite formats, see [SRA Data Formats](https://www.ncbi.nlm.nih.gov/sra/docs/sra-data-formats/). 
+
+## Cache Tab
+
+The **Cache** tab is where you indicate two locations for Toolkit work to occur: 
+
+* Where to store downloaded files: the **_user-repository_** cache
+
+* Where to convert data from one format to another: the **_process-local_** cache
+
+If you need more information on selecting a location for _user-repository_ cache or _process-local_ cache, see [Things to Know](01.-Things-to-Know-Prior-to-Using-Toolkit.md#things-to-know-prior-to-using-toolkit) for more information.  
+
+  ![_Select Directory_](images/02/vdb-config-cache.png)
+
+
+
+
+
+> [!NOTE]
+> The _enable local file-caching_ option is always pre-selected. It should _only_ be deselected in special cases (e.g., compute-clusters - when a common location cannot be configured).  To deselect, press the **i key**.
+
+### **The _user-repository_ Cache**
+
+The _user-repository_ folder must be empty to be added in the text field. 
+
+If you do not enter a path for the _user-repository_ cache and run the _prefetch tool_, the files download to the current working directory. 
+
+In Linux or Mac  
+
+* For _user-repository_, select **/data/$USER** 
+
+   - As _/home/$USER_ is limited to a quota of 16 GB
+ 
+**To set the _user-repository_ cache location:**
+
+1. Press the **O key** to select _user-repository_. The _select directory_ window displays. 
+
+
+
+2. Press the **Tab key** to move your cursor to the **GoTo path** options
+
+![_Select Directory_](images/02/vdb-config-cache-goto.png)
+
+3. From the _Goto path_ window, type in the path to your _user-repository_ folder. The folder for the _user-repository_ must be empty to be added here. 
+
+4. Press the **Tab key** to move to the options at the bottom.  
+
+5. When the red cursor is next to _[ OK ]_, press the **Enter** key. 
+
+6. To confirm the path, when the cursor is next to _[ yes ]_, press the **Enter** key 
+
+![_Select Directory_](images/02/vdb-config-cache-changelocation1.png) 
+
+The new path to displays. 
+
+![_Select Directory_](images/02/vdb-config-cache-changelocation2.png) 
+
+### **The _process-local_ Cache**
+
+If a location is not identified for the _process-local_ cache in Toolkit settings, Toolkit will likely download to the current working directory.  Some tools like the _fasterq-dump tool_ will warn you if it estimates there is not enough space. 
+
+
+**To set the _process-local_ cache location:**
+
+1. From the _Cache_ tab, press the **e key** to select _process-local_. The _select directory_ window displays. 
+
+2. From the _select directory_ window, press the **Tab** key to move your cursor to the **Goto** options 
+
+3. From the _Goto path_ window, **type in the path** to your process-local folder
+
+4. Press the **Tab** key to move to the options at the bottom 
+
+5. When the red cursor is next to _[ OK ]_, press the **Enter** key
+
+6. To confirm the path, when the cursor is next to _[ yes ]_, press the **Enter** key 
+
+The new path to displays.
+
+![New CACHE? PROCeSS LOCAL? ](images/02/vdb-config-cache-changelocation-newpath.png) 
+
+### _RAM Used_ Setting
+
+RAM is memory that is used for processing.  The default setting of 20MB is fine for most users. If you select 0 MB, the code will use a default value of 20 MB.
+
+To change the amount of RAM:
+
+1. Press the **U** key to adjust RAM usage. 
+
+2. Press the **up-arrow** key to increase the amount of RAM 
+
+3. Press the **S** key to save the changes
+
+![RAM Used](images/02/vdb-config-cache-ramused.png)
+
+## AWS/GCP Tabs 
+
+> [!TIP]
+> This section presents information on Cloud-based virtual machines (VMs) and buckets. To learn more, see [SRA in the Cloud](https://www.ncbi.nlm.nih.gov/sra/docs/sra-cloud/).
+
+The _AWS_ tab and the _GCP_ tab are the same except the AWS tab offers an option for AWS accounts with more than one profile. 
+
+![AWS and GCP Tabs](images/02/vdb-config-awsgcp.png)
+
+### **Accept charges for AWS or GCP**
+
+1. Press the **A key** to select the AWS tab or press the **G key** to select the GCP tab
+
+2. Press the **E key** to toggle selecting or deselecting the _accept charges for AWS or GCP_ option
+     * As a rule, SRA downloads data from its AWS or GCP repositories to your AWS or GCP location without egress charges or in rare cases at the lowest cost.  If payment is necessary to download the data, you must provide credentials. See below for _Cloud Access Credentials_.   
+
+### **Report _Cloud Instance Identity_** 
+
+3. Press the **R key** to toggle selecting or deselecting the _report cloud instance identity_ option 
+     * Reporting your cloud instance identity enables Toolkit to source data from a location that is free and as local to your account as possible. If you do not share your Cloud instance identity, SRA will not know the location of your Cloud instance and the system may download from NCBI or AWS ODP, which could be significantly slower. 
+
+### **Cloud Access Credentials** 
+
+SRA’s goal is to download data from its AWS or GCP repository to your AWS or GCP space without egress charges.  Should there be egress charges or access charges, the _credentials_ field provides the billing information to the Cloud provider. For more information on Cloud charges with respect to SRA, see [SRA Cloud Use Costs](https://www.ncbi.nlm.nih.gov/sra/docs/sra-cloud-access-costs/)
+
+
+
+4. Save  your _Cloud Access Credentials_ file to your local hardware or to your VM
+     * To learn how to collect your credentials file, see [Collect Cloud Access Credentials](https://github.com/ncbi/sra-tools/wiki/04.-Cloud-Credentials.
+
+5. Press the **O key** and the _select directory_ window opens 
+
+6. From the _select directory_ window, press the **Tab** key and **Enter** key to build the path to the folder holding the credentials file 
+
+7. If the file contains multiple profiles, enter the **file name** of the profile 
+
+![Cloud Credentials](images/02/vdb-config-cloudaccesscreds.png)
+
+## Tools Tab
+
+The Tools tab gives you the opportunity to change the location of where prefetched data is downloaded. For more information about the Prefetch tool, see [wiki.html](wiki.md#toolkits-prefetch-tool)
+
+1. Press the **T key** or use **Tab** key to tabmove the cursor over to Tools tab 
+
+2. Press the **P key** 
+
+![Tools Tab](images/02/vdb-config-toolstab.png)
+
+3. Press the **up or down arrow** key to select **_user-repository_** cache or **_current directory_**
+
+## Save and Exit 
+
+You have completed the vdb-config settings.   
+
+1. Press the **S key** to save changes 
+
+2. Press the **O key** to close the message,  _Changes successfully saved_
+
+3. Press the **X key** or **Tab** key to the _Exit_ option.
+
+  ![Tools Tab](images/02/vdb-config-toolstabExit.png)
+  
+4. Press the **Enter** key. You will return to your terminal screen and prompt.
+
+
+ # Test Toolkit Set Up
+
+ 1. From command line terminal, change directory to the **bin** folder
+ 2. Type the following and press the **Enter** key:
+
+`fastq-dump --stdout -X 2 SRR390728`
+
+Within a few seconds, the command should produce this exact output (and nothing else):
+
+```
+Read 2 spots for SRR390728
+Written 2 spots for SRR390728
+@SRR390728.1 1 length=72
+CATTCTTCACGTAGTTCTCGAGCCTTGGTTTTCAGCGATGGAGAATGACTTTGACAAGCTGAGAGAAGNTNC
++SRR390728.1 1 length=72
+;;;;;;;;;;;;;;;;;;;;;;;;;;;9;;665142;;;;;;;;;;;;;;;;;;;;;;;;;;;;;96&&&&(
+@SRR390728.2 2 length=72
+AAGTAGGTCTCGTCTGTGTTTTCTACGAGCTTGTGTTCCAGCTGACCCACTCCCTGGGTGGGGGGACTGGGT
++SRR390728.2 2 length=72
+;;;;;;;;;;;;;;;;;4;;;;3;393.1+4&&5&&;;;;;;;;;;;;;;;;;;;;;<9;<;;;;;464262
+```
