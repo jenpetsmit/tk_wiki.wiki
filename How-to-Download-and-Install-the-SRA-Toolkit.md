@@ -1,0 +1,80 @@
+
+
+If you have downloaded an older version of Toolkit, 
+1. Check the table below and see if there is a newer version
+2. Before installing a newer version, delete or remove the outdated version.
+3. Update your PATH variable to the new version. See [Setting the PATH Variable for more information](https://github.com/jenpetsmit/tk_wiki/blob/main/toolkit-command-line-for-beginners.md#setting-the-path-variable)
+
+Toolkit can be downloaded and installed on to a local computer or to an AWS or GCP virtual machine (VM).   
+
+## Download the SRA Toolkit 
+
+There are Toolkits available for the following 64-bit operating systems: 
+
+ Instructions for Linux/Mac and Windows are below
+
+
+| Current SRA Toolkit for Each Operating System <br> Compiled binaries/install scripts of March 5, 2024, version 3.1.0: | Additional Infomration |
+| --- | --- | 
+| [MacOS 64-bit architecture](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/3.1.0/sratoolkit.3.1.0-mac-x86_64.tar.gz)|   |
+| [MacOS Arm64 bit architecture](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/3.1.0/sratoolkit.3.1.0-mac-arm64.tar.gz)
+| [CentOS Linux 64-bit architecture](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/3.1.0/sratoolkit.3.1.0-centos_linux64.tar.gz)     | non-sudo tar archive  | 
+| [Ubuntu Linux 64-bit architecture](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/3.1.0/sratoolkit.3.1.0-ubuntu64.tar.gz)    | non-sudo tar archive  | 
+| [Cloud - apt-get install script](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/3.1.0/setup-apt.sh)   | for Debian and Ubuntu - requires sudo permissions  | 
+| [Cloud - yum install script](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/3.1.0/setup-yum.sh)   | for CentOS - requires sudo permissions  | 
+| [Docker image repository](https://hub.docker.com/r/ncbi/sra-tools)   |   | 
+| [MS Windows 64-bit architecture](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/3.1.0/sratoolkit.3.1.0-win64.zip) |   |  
+
+### File Checksums
+[You may validate downloaded files with md5 checksums](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/3.1.0/md5sum.txt) computed using _md5sum -b_.
+
+## Installation Instructions
+* [Linux/Mac](#-Install-Toolkit-Instructions-for-Linux/Mac)
+* [PC](#-Install-Toolkit-Instructions-for-Linux/Mac) 
+
+
+# Install Toolkit Instructions for Linux/Mac 
+
+The installation processes for Mac OS X and Linux are similar. 
+
+1. Open a Command Terminal
+    - For Mac OS, from the _Dock_, click the **Launchpad** icon
+    - In the _search_ field type **Terminal** to open a Command terminal
+ 
+2. From the table above, download the Toolkit for your operating system.    
+
+3. Use one of the following commands, replacing **_current_** with the downloaded version number :  
+
+    - **Ubuntu:** `wget --output-document sratoolkit.tar.gz https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-ubuntu64.tar.gz`
+
+    - **CentOS:** `wget --output-document sratoolkit.tar.gz https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-centos_linux64.tar.gz`
+
+    - **Mac OS X:** `curl --output sratoolkit.tar.gz https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-mac64.tar`
+
+
+4. Extract the contents of the tar file using the following command: 
+
+`tar -xzf sratoolkit.tar.gz`
+
+![Extracting the Contents of the Tar File](images/01/downloadingTK.png)
+
+This will create a directory. For example "sratoolkit.3.0.7-ubuntu64"
+
+5. Set the PATH variable
+
+   a. See [Toolkit Command Line for Beginners-Setting the PATH Variable for more information](https://github.com/jenpetsmit/tk_wiki/blob/main/toolkit-command-line-for-beginners.md#setting-the-path-variable)
+
+
+
+6. Next you will set **Toolkit Settings** for your system. [Click to go to Review and Adjust Toolkit Settings](02.-Review-and-Adjust-Toolkit-Settings.md#review-and-adjust-toolkit-settings)
+
+## Install Toolkit Instructions for Windows OS
+1. From the table above, click on the Windows link to download the file
+
+2. Extract the contents of the zipped file
+  
+3. Launch Windows Explorer. From Toolkit's bin directory, copy the path to the bin directory
+
+4. Set the PATH variable. See [Setting the PATH Variable for more information](https://github.com/jenpetsmit/tk_wiki/blob/main/toolkit-command-line-for-beginners.md#setting-the-path-variable)
+   
+5. Next you will set **Toolkit Settings** for your system. [Click to go to Review and Adjust Toolkit Settings](02.-Review-and-Adjust-Toolkit-Settings.md#review-and-adjust-toolkit-settings)
