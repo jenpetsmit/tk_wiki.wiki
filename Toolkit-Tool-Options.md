@@ -6,7 +6,7 @@
 
 # Prefetch
 
-From the command line from bin direcotry, type the following to see a list of options: 
+From the command line from bin directory, type the following to see a list of options: 
 
 `Prefetch --help`
 
