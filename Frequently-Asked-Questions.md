@@ -83,7 +83,7 @@ Check the size of your accession in [NCBI Search Results](https://www.ncbi.nlm.n
 
 **Figure: Finding the Accession Size Using NCBI Entrez Search**
 
-![Where to find accession size](images/wiki/gibibutyes.png)
+![Where to find accession size](https://github.com/jenpetsmit/tk_wiki/blob/main/images/wiki/gibibutyes.png)
 
 Alternatively, from the command line terminal, type the following command to see information that includes the size of the accession in bytes: 
 
