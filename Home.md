@@ -77,7 +77,7 @@ You can download SRA data without egress charges from the following options:
 
 **Figure: SRA End User Access Costs**
 
-![SRA End User Access Costs](images/wiki/datadownloadcosts.png)
+![SRA End User Access Costs](https://github.com/jenpetsmit/tk_wiki/blob/main/images/wiki/datadownloadcosts.png)
 
 For more information on the Cloud, see [SRA in the Cloud](https://www.ncbi.nlm.nih.gov/sra/docs/sra-cloud/) on the NCBI website and [Install Toolkit in the Cloud](01.-Downloading-SRA-Toolkit.md). 
 
