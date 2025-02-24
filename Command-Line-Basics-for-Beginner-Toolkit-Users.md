@@ -11,7 +11,7 @@ In simple terms, the _current working directory (CWD)_ is the folder from which 
   
 **Figure: Example of the current _Working Directory_**
 
-![Image of Working Directory](images/wiki/workingdir.png)]
+![Image of Working Directory](https://github.com/jenpetsmit/tk_wiki/blob/main/images/wiki/workingdir.png)]
 
 See [What is a Current Directory](https://www.computerhope.com/jargon/c/currentd.htm) for more information.
 
@@ -40,13 +40,13 @@ The structure of folders is a vertical hierarchy.
 
   `cd <name of directory>`
 
-![c d Documents](images/wiki/cd_command.png)
+![c d Documents](https://github.com/jenpetsmit/tk_wiki/blob/main/images/wiki/cd_command.png)
 
 4. To change to a directory more than one level down, type 
  
   `cd <path/to/directory>`
 
-![c d Documents](images/wiki/cd_command2.png)
+![c d Documents](https://github.com/jenpetsmit/tk_wiki/blob/main/images/wiki/cd_command2.png)
 
 5.	To change directories to:
   *  one level higher, type
@@ -76,7 +76,7 @@ After you download the SRA Toolkit, the Toolkit tools are located in the _bin_ d
 
 **Figure: For Windows users, an example of the _cd_ command with path to bin**
 
-![Windows Users Path to Bin](images/wiki/win_pathtobin.png)
+![Windows Users Path to Bin](https://github.com/jenpetsmit/tk_wiki/blob/main/images/wiki/win_pathtobin.png)
 
 2.	Using the commands shown below, replace **path/to/bin** with your **path to the bin directory**:
 
